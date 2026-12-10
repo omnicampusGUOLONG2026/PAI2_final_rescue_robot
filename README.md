@@ -1,0 +1,2 @@
+# PAI2_final_rescue_robot
+AI見守り・接触救護移動マニピュレータシステム：YOLO Pose転倒検知と力制御アームによる病室内一次救護の自動化
